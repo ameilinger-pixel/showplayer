@@ -1,6 +1,6 @@
 # Showplayer QLab (Standalone)
 
-Cross-platform audio show playback app (Electron + React). **Not part of the base44 app** — no shared source or npm workspace with that project. Treat this directory as its own repo and editor workspace.
+Cross-platform audio show playback app (Electron + React). **Standalone:** its own Git repo only — not part of base44 or any monorepo. **Do not** clone this repository into a subfolder of itself (e.g. no nested `showplayer/` with another `.git`). Open **this folder** as the project root in your editor and in GitHub Desktop.
 
 ## Features included
 

@@ -1,3 +1,6 @@
+# If you clone the same GitHub repo into this folder by mistake, ignore it
+showplayer/
+
 node_modules
 dist
 dist-electron
